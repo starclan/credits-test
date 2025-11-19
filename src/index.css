@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 可选：加一点全局字体 */
+body {
+  @apply bg-white text-[#37352F] font-sans;
+}
